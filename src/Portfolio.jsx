@@ -57,19 +57,19 @@ const CV_DATA = {
     },
     {
       nombre: "Book&Cut",
-      descripcion: "Aplicación de gestión de citas para barberías.",
+      descripcion: "Aplicación de gestión de citas para barberías en la cuál el usuario simplemente registrándose como cliente puede pedir cita con menos de 5 clicks en cualquier barbería de su zona. \n La aplicación estaba pensada para lanzarse tras su exposición como Trabajo de Fin de Grado pero el desarrollo no avanzó lamentablemente.",
       tecnologias: ["Spring Boot", "Flutter", "Java", "Dart"],
       destacado: true,
     },
     {
       nombre: "flash-entry-crypto-alert",
-      descripcion: "Programa de monitorización de criptomonedas.",
+      descripcion: "Programa de monitorización de criptomonedas que permite al usuario recibir alertas en tiempo real cuando el baremo que configura dentro de la aplicación varía tanto arriba como abajo el precio de una criptomoneda que el usuario quiera llevar el control.",
       tecnologias: ["React Native"],
       destacado: false,
     },
     {
       nombre: "networking",
-      descripcion: "Red social entre trabajadores para publicar eventos cercanos sobre tecnología.",
+      descripcion: "Red social entre trabajadores para publicar eventos cercanos sobre tecnología. \n Este proyecto fue desarrollado por mi y más compañeros de clase durante nuestra etapa en las prácticas de empresa, la aplicación quedó en un estado 'base' en el que no era posible su funcionamiento, pero esperamos que los desarrolladores de la empresa siguienran nuestro trabajo y algún día podamos verla funcionando.",
       tecnologias: ["React Native", "React JS", "TypeScript", "JavaScript"],
       destacado: false,
     },
@@ -87,7 +87,7 @@ const CV_DATA = {
     { idioma: "Español", nivel: "Nativo" },
     { idioma: "Inglés", nivel: "B1 - Certified by University of Oxford" },
   ],
-  intereses: ["Desarrollo open source", "Diseño UI/UX", "Páginas web", "Videojuegos"],
+  intereses: ["Desarrollo open source", "Diseño UI/UX", "Páginas web", "Videojuegos", "Full Stack Development", "Desarrollo móvil"],
 };
 
 const NAV_ITEMS = [
