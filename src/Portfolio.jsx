@@ -14,7 +14,7 @@ const CV_DATA = {
   telefono: "+34 652425974",
   linkedin: "https://www.linkedin.com/in/-ivaanrubio/",
   github: "https://github.com/ivaanrubio47",
-  sobreMi: "Desarrollador Junior apasionado por el desarrollo móvil y de software. Buscando integrarme en un equipo técnico experimentado donde aportar valor, mientras sigo aprendiendo y escalando mis conocimientos tecnológicos.",
+  sobreMi: "Desarrollador de aplicaciones con experiencia en resolución de problemas reales con empresas y proyectos propios. Apostando por el desarrollo autónomo y la mejora continua de mis habilidades. \n Experimentado también en la hostelería como camarero de terraza y barra en discoteca, con habilidades de comunicación y trabajo en equipo.",
   experiencia: [
     {
       empresa: "Veyve",
